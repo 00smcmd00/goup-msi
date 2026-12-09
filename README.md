@@ -5,7 +5,7 @@ A lightweight CLI utility for Windows that checks for the latest stable Go relea
 ## Features
 
 - Checks the currently installed Go version (`go env GOVERSION`).
-- Fetches the latest stable Windows release (`amd64` / `arm64`) from `go.dev`.
+- Fetches the latest stable Windows release (`amd64` / `arm64` / `386`) from `go.dev`.
 - Displays a real-time progress bar with download speed and ETA.
 - Verifies the SHA256 checksum before launching the installer.
 - Automatically cleans up the temporary `.msi` file after installation.
