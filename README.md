@@ -19,7 +19,7 @@ A lightweight CLI utility for Windows that checks for the latest stable Go relea
 
 ### Install via Go
 ```bash
-go install https://github.com/00smcmd00/goup-msi
+go install github.com/00smcmd00/goup-msi@latest
 ```
 
 ## Usage
